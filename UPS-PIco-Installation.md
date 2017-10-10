@@ -1,5 +1,7 @@
 # UPS PIco Installation Guide
 
+[Please Review the Latest Manual for Most up to Date Information](https://app.box.com/s/lttyua34ndc99ga6p3diyd81qyn1ogwi)
+
 ## Update System & Download Packages
 
 The UPS PIco utilises a Daemon (background process) to manage function, which requires setup prior to installation and use of the UPS PIco. This Daemon includes the email broadcasting system for PIco email alerts.
