@@ -50,7 +50,9 @@ You will also need to edit the /boot/cmdline.txt file
 And remove the text that reads
 
     console=serial0,115200
+
 or
+
     console=ttyAMA0,115200
 
 To re-enable it when you have finished (**ONLY DO THIS AFTER THE FIRMWARE UPDATE**):
