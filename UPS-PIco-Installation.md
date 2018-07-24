@@ -10,10 +10,6 @@ User : pi
 
 Password : 1
 
-# Firmware
-
-[Latest Firmware 0xE3](https://drive.google.com/open?id=1KpqbVpRjOqk3IXgTRSPFSLUFVe1iLLFc)
-
 ## Update System & Download Packages
 
 The UPS PIco utilises a Daemon (background process) to manage function, which requires setup prior to installation and use of the UPS PIco. This Daemon includes the email broadcasting system for PIco email alerts.
