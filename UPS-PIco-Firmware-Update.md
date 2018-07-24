@@ -2,6 +2,10 @@
 
 [Firmware](http://108.175.10.239/viewforum.php?f=25&sid=a7edd14898a83819f81e4cc4a39f3ff1)
 
+[Firmware Update Script](https://www.modmypi.com/download/pimodules/9600_picofuHV3.0.py)
+
+[Latest Firmware 0xE3](https://drive.google.com/open?id=1KpqbVpRjOqk3IXgTRSPFSLUFVe1iLLFc)
+
 # UPS PIco Installation Guide
 
 [Please Review the Latest Manual for Most up to Date Information](https://drive.google.com/open?id=1GT3Q0WAXriDvFNevW2MRNGomZwrixBxI)
@@ -13,10 +17,6 @@
 User : pi
 
 Password : 1
-
-# Firmware
-
-[Latest Firmware 0xE3](https://drive.google.com/open?id=1KpqbVpRjOqk3IXgTRSPFSLUFVe1iLLFc)
 
 The UPS PiCo features an embedded serial bootloader which allows users to manually update the unit’s firmware via a dedicated python script.
 
