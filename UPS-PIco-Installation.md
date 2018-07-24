@@ -10,7 +10,7 @@ User : pi
 
 Password : 1
 
-#Firmware
+# Firmware
 
 [Latest Firmware 0xE3](https://drive.google.com/open?id=1KpqbVpRjOqk3IXgTRSPFSLUFVe1iLLFc)
 
