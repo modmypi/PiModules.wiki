@@ -5,6 +5,7 @@
 [8GB MicroSD with Pre-Installed Drivers NOOBS 2.8.1](https://drive.google.com/open?id=1YkKdjYMnC6vPaf1LdNnbcgyqQ3CAraJJ)
 
 User : pi
+
 Password : 1
 
 [Latest Firmware 0xE3](https://drive.google.com/open?id=1KpqbVpRjOqk3IXgTRSPFSLUFVe1iLLFc)
