@@ -1,7 +1,22 @@
 # UPS PIco Firmware Update
 
-### [Firmware Download](http://forum.modmypi.com/technical-support/ups-pico-firmware-update-troubleshooting-t1106.html)
-### [Alternative Firmware Download](http://www.forum.pimodules.com/viewforum.php?f=25)
+### [Firmware Download](http://108.175.10.239/viewforum.php?f=25&sid=a7edd14898a83819f81e4cc4a39f3ff1)
+
+# UPS PIco Installation Guide
+
+[Please Review the Latest Manual for Most up to Date Information](https://drive.google.com/open?id=1GT3Q0WAXriDvFNevW2MRNGomZwrixBxI)
+
+# Pre-loaded OS Image
+
+[8GB MicroSD with Pre-Installed Drivers NOOBS 2.8.1](https://drive.google.com/open?id=1YkKdjYMnC6vPaf1LdNnbcgyqQ3CAraJJ)
+
+User : pi
+
+Password : 1
+
+# Firmware
+
+[Latest Firmware 0xE3](https://drive.google.com/open?id=1KpqbVpRjOqk3IXgTRSPFSLUFVe1iLLFc)
 
 The UPS PiCo features an embedded serial bootloader which allows users to manually update the unit’s firmware via a dedicated python script.
 
