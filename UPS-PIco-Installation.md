@@ -2,6 +2,13 @@
 
 [Please Review the Latest Manual for Most up to Date Information](https://drive.google.com/open?id=1GT3Q0WAXriDvFNevW2MRNGomZwrixBxI)
 
+[8GB MicroSD with Pre-Installed Drivers NOOBS 2.8.1](https://drive.google.com/open?id=1YkKdjYMnC6vPaf1LdNnbcgyqQ3CAraJJ)
+
+User : pi
+Password : 1
+
+[Latest Firmware 0xE3](https://drive.google.com/open?id=1KpqbVpRjOqk3IXgTRSPFSLUFVe1iLLFc)
+
 ## Update System & Download Packages
 
 The UPS PIco utilises a Daemon (background process) to manage function, which requires setup prior to installation and use of the UPS PIco. This Daemon includes the email broadcasting system for PIco email alerts.
