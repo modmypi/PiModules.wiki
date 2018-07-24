@@ -1,6 +1,6 @@
 # UPS PIco Installation Guide
 
-[Please Review the Latest Manual for Most up to Date Information](http://www.pimodules.com/_pdf/24_0x40_W_UPS%20PIco%20HV3.0.pdf)
+[Please Review the Latest Manual for Most up to Date Information](https://drive.google.com/open?id=1GT3Q0WAXriDvFNevW2MRNGomZwrixBxI)
 
 ## Update System & Download Packages
 
