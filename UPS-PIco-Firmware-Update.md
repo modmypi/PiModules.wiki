@@ -2,7 +2,7 @@
 
 [Firmware](http://108.175.10.239/viewforum.php?f=25&sid=a7edd14898a83819f81e4cc4a39f3ff1)
 
-[Firmware Update Script](https://www.modmypi.com/download/pimodules/9600_picofuHV3.0.py)
+[Firmware Update Script](https://drive.google.com/file/d/1Pdaiei2mLV-yE3-bb357cqi0u3eou_K6)
 
 [Latest Firmware 0xE3](https://drive.google.com/open?id=1KpqbVpRjOqk3IXgTRSPFSLUFVe1iLLFc)
 
