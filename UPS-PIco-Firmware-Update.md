@@ -1,6 +1,6 @@
 # UPS PIco Firmware Update
 
-### [Firmware Download](http://108.175.10.239/viewforum.php?f=25&sid=a7edd14898a83819f81e4cc4a39f3ff1)
+[Firmware](http://108.175.10.239/viewforum.php?f=25&sid=a7edd14898a83819f81e4cc4a39f3ff1)
 
 # UPS PIco Installation Guide
 
