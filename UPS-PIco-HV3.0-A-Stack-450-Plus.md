@@ -11,7 +11,7 @@ In addition to all the features contained in the standard UPS PIco, the UPS PIco
 * **Bi Stable (Zero Power) Relay** - With dual separated independent contacts
 * **Optical Isolated Input (Opto-Coupler)** – Readable as A/D values 
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/pico/plus/DSC_0849.jpg)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/pico/plus/DSC_0849.jpg)
 
 The UPS PIco is equipped with a 450mAh LiPO battery specially designed to enable safe shutdown during a power cut. Additionally, this can be easily upgraded to the extended 4000mAh or 8000mAh versions, which enables prolonged use of a Raspberry Pi for up to 16 hours without a power supply connected!
 
@@ -21,7 +21,7 @@ The UPS PIco is powered and the battery pack intelligently charged via the GPIO 
 
 The UPS PIco can also be equipped with an optional Infra-Red Receiver which is routed directly to GPIO18 via the PCB for remote IR operations. Additionally the PIco includes an Automatic Temperature Control PWM FAN controller, and can be equipped with a Micro Fan Kit, which enables the use of the Raspberry Pi in extreme conditions including very high temperature environments. The UPS PIco is designed to be 100% compliant with HAT standards for the Raspberry Pi and includes a Gold Plated Reset Pin, with install locations for the Raspberry Pi Zero, B+/2 and 3.
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/pico/update-2/ups-pico-stack-plus.png)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/pico/update-2/ups-pico-stack-plus.png)
 
 **Feature List**
 
@@ -75,4 +75,4 @@ The UPS PIco can also be equipped with an optional Infra-Red Receiver which is r
 * Terminal Block Add-on Board; with A/D Converter, Voltage Follower & 12V RS232 Interface
 * UPS PIco Case
 
-![](https://www.modmypi.com/image/data/git/ups-pico/pico-wiki-3.jpg)
+![](https://www.modmypi.com/image/catalog/git/ups-pico/pico-wiki-3.jpg)
